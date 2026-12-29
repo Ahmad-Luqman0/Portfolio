@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmad Luqman, Data Scientist</title>
+  <meta name="description" content="Ahmad Luqman is a data scientist in Islamabad with a BS in Data Science from FAST-NUCES. Machine learning, NLP, computer vision and forecasting.">
+  <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1622" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Ahmad Luqman, Data Scientist">
+  <meta property="og:description" content="Machine learning, NLP, computer vision and forecasting, built into working products.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    const saved = localStorage.getItem("theme");
+    if (saved) document.documentElement.dataset.theme = saved;
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="mark" href="#top">Ahmad Luqman</a>
+    <nav aria-label="Sections">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Switch between light and dark" title="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" data-shape="clusters" data-caption="Figure 1. Raw data, before any model has looked at it. Drag to turn it.">
+      <div class="copy">
+        <p class="role">Data scientist in Islamabad</p>
+        <h1>Ahmad Luqman</h1>
+        <p class="lede">I build machine learning systems and ship them as working products, from speech-to-text moderation to electricity load forecasting.</p>
+        <p class="school">BS Data Science, FAST-NUCES, 2026</p>
+        <div class="actions">
+          <a class="button primary" href="#work">See my projects</a>
+          <a class="button" href="/Ahmad_Luqman_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="work">
+      <section class="chapter" data-shape="waveform" data-caption="Figure 2. Speech as a waveform. The amber stretch is the part flagged as offensive.">
+        <div class="copy">
+          <p class="kicker">Final Year Project</p>
+          <h2>Smart Content Moderation Platform</h2>
+          <p>An end-to-end platform that moderates video. It extracts the audio, transcribes it with speech-to-text models, then uses NLP to flag offensive language and hate speech automatically.</p>
+          <p>Built as one pipeline, from audio extraction through transcription to text classification, so moderation scales without a person watching every video.</p>
+          <p class="tools">Python, NLP, speech-to-text</p>
+          <a class="link" href="https://github.com/Ahmad-Luqman0/Content-Moderation-AI-Dashboard">View the dashboard code</a>
+        </div>
+      </section>
+
+      <section class="chapter" data-shape="monitoring" data-caption="Figure 3. Working time split into productive, neutral and wasted, beside the screen it came from.">
+        <div class="copy">
+          <p class="kicker">Final Year Project</p>
+          <h2>Stealth Employee Monitoring System</h2>
+          <p>An enterprise monitoring system that tracks user activity, productivity and sessions through a Windows service. UI Automation classifies activity in real time as productive, neutral or wasted.</p>
+          <p>It captures browser URLs across Chrome, Edge and Firefox, takes screenshots automatically, and shows everything in a React dashboard.</p>
+          <p class="tools">Python, PostgreSQL, React, Windows Services</p>
+          <a class="link" href="https://github.com/Ahmad-Luqman0/Dashboard_Stealth">View the dashboard code</a>
+        </div>
+      </section>
+
+      <section class="chapter" data-shape="worknest" data-caption="Figure 4. Floor plans of two co-working sites. Amber marks door devices; the arcs are network links.">
+        <div class="copy">
+          <p class="kicker">Co-working platform</p>
+          <h2>WorkNest</h2>
+          <p>The software behind a two-location co-working business: an Angular staff portal, a customer website and a React Native app. It covers bookings, quotations, e-signed agreements, invoicing and payments on a .NET API, with dashboards for 9 staff roles and single sign-on through Firebase.</p>
+          <p>I also built access control for 62 Hikvision door machines, and monitoring for the UniFi and Grandstream networks, with live device status, attendance and room reports exported to Excel and PDF.</p>
+          <p class="tools">Angular, React Native, TypeScript, Firebase, .NET</p>
+          <a class="link" href="https://github.com/Ahmad-Luqman0/WorkNest_HikVision_AccessControl">View the access control code</a>
+        </div>
+      </section>
+
+      <section class="chapter" data-shape="forecast" data-caption="Figure 5. Electricity demand across hours and days. Amber marks the day being forecast.">
+        <div class="copy">
+          <p class="kicker">Data mining</p>
+          <h2>Electric Load Forecasting</h2>
+          <p>Models that forecast next-day hourly electricity demand for 10 U.S. cities from weather and time features, comparing Random Forest, XGBoost and LSTM.</p>
+          <p>Clustering with K-Means, DBSCAN and hierarchical methods, reduced with PCA and t-SNE, shows how consumption follows the weather. A React dashboard lets you choose inputs, explore clusters and read forecasts.</p>
+          <p class="tools">Python, scikit-learn, XGBoost, React, Jupyter</p>
+        </div>
+      </section>
+
+      <section class="chapter" data-shape="road" data-caption="Figure 6. A road with its counting line. A car is logged only once it crosses.">
+        <div class="copy">
+          <p class="kicker">Computer vision at AJCL</p>
+          <h2>Car Counting and Plate Recognition</h2>
+          <p>A system that counts cars and reads number plates. A GUI tool sets a counting line, and a car is logged only after it crosses, in a direction you choose.</p>
+          <p>Every detected car's plate is read and stored, and a dashboard reports counts by date and time alongside each car's image and plate number.</p>
+          <p class="tools">Python, YOLOv8, OpenCV, PyQt5</p>
+          <a class="link" href="https://github.com/Ahmad-Luqman0/Couting-Cars-After-Passing-a-speicific-line">View the counting code</a>
+        </div>
+      </section>
+    </div>
+
+    <section id="experience" class="chapter" data-shape="helix" data-caption="Figure 7. A career so far, as a timeline.">
+      <div class="copy wide">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li><h3>Software Engineer, Let's Innovate</h3><p class="when">August 2026 to now</p></li>
+          <li><h3>Research Associate, AJCL</h3><p class="when">September 2025 to May 2026</p></li>
+          <li><h3>Business Analytics Intern, AJCL</h3><p class="when">July to August 2025</p>
+            <p>Built the car counting and plate recognition system and its reporting dashboard.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter more" data-shape="sphere" data-caption="Figure 8. Points spread over a sphere. Amber points mark the smaller projects.">
+      <div class="copy wide">
+        <h2>More on GitHub</h2>
+        <ul class="repos">
+          <li><a href="https://github.com/Ahmad-Luqman0/Hate-Speech-Classifier">Hate Speech Classifier</a><p>A fine-tuned DeBERTa model with a FastAPI backend and React app.</p></li>
+          <li><a href="https://github.com/Ahmad-Luqman0/Transformer-based-Review-Understanding-with-RAG--Enhanced-Explanation-Generation">Transformer + RAG</a><p>Built from scratch in PyTorch. 83.3% sentiment accuracy, and retrieval lowers perplexity by about 5%.</p></li>
+          <li><a href="https://github.com/Ahmad-Luqman0/MLOPs-airflow-mlflow-pipeline">MLOps Pipeline</a><p>Airflow and MLflow train, evaluate and register models automatically.</p></li>
+          <li><a href="https://github.com/Ahmad-Luqman0/Face-Emotion-Detectection_Using-CNN-Models">Facial Expression Recognition</a><p>VGG16 classifies eight emotions and predicts valence and arousal.</p></li>
+          <li><a href="https://github.com/Ahmad-Luqman0/MyUni-Dash">MyUni Dashboard</a><p>Student, fee and staff reporting for a university.</p></li>
+          <li><a href="https://github.com/Ahmad-Luqman0/Legal-Clause-Similarity-Detection-Using-Deeplearning-Baselines">Legal Clause Similarity</a><p>BiLSTM and attention-based Siamese networks compared.</p></li>
+        </ul>
+
+        <h2 id="skills">Skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd>Python, SQL, C++, C</dd>
+          <dt>Machine learning</dt><dd>scikit-learn, TensorFlow, XGBoost, Pandas, NumPy, NLTK</dd>
+          <dt>Visualization</dt><dd>Matplotlib, Seaborn, Tableau, Excel</dd>
+          <dt>Data and tools</dt><dd>MySQL, MongoDB, Jupyter Notebook, VS Code, Node.js</dd>
+          <dt>Working with people</dt><dd>Problem solving, analytical reporting, stakeholder communication</dd>
+        </dl>
+
+        <h2>Education</h2>
+        <dl class="skills">
+          <dt>BS Data Science</dt><dd>FAST-NUCES, Islamabad. Graduated June 2026</dd>
+          <dt>FSc Pre-Engineering</dt><dd>Punjab College of Science, Islamabad. May 2022</dd>
+          <dt>Certificates</dt><dd>The Data Science Course 2023: Complete Data Science Bootcamp (365 Careers), and Python from Zero to Hero</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="chapter contact" data-shape="clusters" data-caption="Figure 9. Raw data again, as at the top of the page.">
+      <div class="copy">
+        <h2>Contact</h2>
+        <p>Email is the fastest way to reach me. My CV has my phone number.</p>
+        <div class="actions">
+          <a class="button primary" href="mailto:ahmadluqman205@gmail.com">Email me</a>
+          <a class="button" href="https://linkedin.com/in/ahmad-luqman0">LinkedIn</a>
+          <a class="button" href="https://github.com/Ahmad-Luqman0">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <p class="caption" aria-live="off"></p>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
