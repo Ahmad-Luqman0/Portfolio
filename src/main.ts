@@ -20,20 +20,12 @@ function webgl() {
   }
 }
 
-// Theme: follow the system until the visitor picks one.
-document.querySelector(".theme")!.addEventListener("click", () => {
-  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  root.dataset.theme = dark ? "light" : "dark";
-  localStorage.setItem("theme", root.dataset.theme);
-  scene?.setPalette(palette());
-});
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => scene?.setPalette(palette()));
 
 let scene: import("./scene").Scene | undefined;
 const narrow = matchMedia("(max-width: 860px)");
 const place = () => {
-  scene?.setOffset(narrow.matches ? 0 : 1.75, narrow.matches ? 1.3 : 0);
-  scene?.setScale(narrow.matches ? 0.56 : 0.92);
+  scene?.setOffset(narrow.matches ? 0 : 0.2, narrow.matches ? 0.2 : 0);
+  scene?.setScale(narrow.matches ? 0.62 : 1);
 };
 
 function show(section: HTMLElement) {
@@ -53,7 +45,7 @@ const watcher = new IntersectionObserver(
 if (webgl()) {
   import("./scene").then(({ Scene }) => {
     const canvas = document.querySelector<HTMLCanvasElement>("#scene")!;
-    scene = new Scene(canvas, narrow.matches ? 5000 : 11000, palette());
+    scene = new Scene(canvas, narrow.matches ? 5000 : 12000, palette(), true);
     place();
     narrow.addEventListener("change", place);
     canvas.classList.add("ready");

@@ -37,7 +37,8 @@ const samplers: Record<ShapeName, Sampler> = {
   clusters: (i, r) => {
     const c = [[-1.5, 0.8, -0.4], [1.3, 1.1, 0.5], [0.2, -0.2, 1.2], [-0.9, -1.2, 0.3], [1.5, -0.9, -0.8]][i % 5];
     const s = 0.42;
-    return [c[0] + gauss(r) * s, c[1] + gauss(r) * s, c[2] + gauss(r) * s, i % 5 === 2 ? 1 : i % 5 === 4 ? 2 : 0];
+    const role = [1, 0, 1, 0, 2][i % 5];
+    return [c[0] + gauss(r) * s, c[1] + gauss(r) * s, c[2] + gauss(r) * s, role];
   },
   // Speech as a 3D waveform ribbon; one flagged stretch turns amber.
   waveform: (_i, r) => {
